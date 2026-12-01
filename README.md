@@ -32,7 +32,8 @@ source ~/.bashrc
 **2.1 编辑配置文件**
 使用 `vi` 编辑器打开（或创建）Rclone 的配置文件：
 ```bash
-vi .config/rclone/rclone.conf
+rclone config file
+vi XXXXX/XXXXX/.config/rclone/rclone.conf
 ```
 
 **2.2 导入配置信息**
